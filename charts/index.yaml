@@ -3,7 +3,7 @@ entries:
   forgejo:
   - apiVersion: v2
     appVersion: 15.0.12
-    created: "2026-11-29T11:15:10.212327676Z"
+    created: "2026-12-09T15:44:49.292781446Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -37,7 +37,7 @@ entries:
     version: 17.3.3
   - apiVersion: v2
     appVersion: 15.0.11
-    created: "2026-11-29T11:15:10.20945365Z"
+    created: "2026-12-09T15:44:49.290320668Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -71,7 +71,7 @@ entries:
     version: 17.3.2
   - apiVersion: v2
     appVersion: 15.0.10
-    created: "2026-11-29T11:15:10.206513777Z"
+    created: "2026-12-09T15:44:49.287142706Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -105,7 +105,7 @@ entries:
     version: 17.3.1
   - apiVersion: v2
     appVersion: 15.0.10
-    created: "2026-11-29T11:15:10.202317243Z"
+    created: "2026-12-09T15:44:49.284836612Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -139,7 +139,7 @@ entries:
     version: 17.3.0
   - apiVersion: v2
     appVersion: 15.0.9
-    created: "2026-11-29T11:15:10.199450981Z"
+    created: "2026-12-09T15:44:49.282047318Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -173,7 +173,7 @@ entries:
     version: 17.2.0
   - apiVersion: v2
     appVersion: 15.0.9
-    created: "2026-11-29T11:15:10.195403114Z"
+    created: "2026-12-09T15:44:49.279518578Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -207,7 +207,7 @@ entries:
     version: 17.1.7
   - apiVersion: v2
     appVersion: 15.0.8
-    created: "2026-11-29T11:15:10.192550116Z"
+    created: "2026-12-09T15:44:49.277081135Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -241,7 +241,7 @@ entries:
     version: 17.1.6
   - apiVersion: v2
     appVersion: 15.0.7
-    created: "2026-11-29T11:15:10.189647525Z"
+    created: "2026-12-09T15:44:49.27385479Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -275,7 +275,7 @@ entries:
     version: 17.1.5
   - apiVersion: v2
     appVersion: 15.0.6
-    created: "2026-11-29T11:15:10.1856959Z"
+    created: "2026-12-09T15:44:49.271612041Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -309,7 +309,7 @@ entries:
     version: 17.1.4
   - apiVersion: v2
     appVersion: 15.0.5
-    created: "2026-11-29T11:15:10.182898419Z"
+    created: "2026-12-09T15:44:49.268592008Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -343,7 +343,7 @@ entries:
     version: 17.1.3
   - apiVersion: v2
     appVersion: 15.0.4
-    created: "2026-11-29T11:15:10.179038173Z"
+    created: "2026-12-09T15:44:49.266307426Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -377,7 +377,7 @@ entries:
     version: 17.1.2
   - apiVersion: v2
     appVersion: 15.0.3
-    created: "2026-11-29T11:15:10.176275929Z"
+    created: "2026-12-09T15:44:49.264083326Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -411,7 +411,7 @@ entries:
     version: 17.1.1
   - apiVersion: v2
     appVersion: 15.0.2
-    created: "2026-11-29T11:15:10.173468077Z"
+    created: "2026-12-09T15:44:49.261060699Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -445,7 +445,7 @@ entries:
     version: 17.1.0
   - apiVersion: v2
     appVersion: 15.0.1
-    created: "2026-11-29T11:15:10.169460134Z"
+    created: "2026-12-09T15:44:49.25885028Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -479,7 +479,7 @@ entries:
     version: 17.0.1
   - apiVersion: v2
     appVersion: 15.0.0
-    created: "2026-11-29T11:15:10.166764186Z"
+    created: "2026-12-09T15:44:49.256001741Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -513,7 +513,7 @@ entries:
     version: 17.0.0
   - apiVersion: v2
     appVersion: 14.0.4
-    created: "2026-11-29T11:15:10.163768367Z"
+    created: "2026-12-09T15:44:49.253922429Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -547,7 +547,7 @@ entries:
     version: 16.2.2
   - apiVersion: v2
     appVersion: 14.0.3
-    created: "2026-11-29T11:15:10.160155308Z"
+    created: "2026-12-09T15:44:49.251807864Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -581,7 +581,7 @@ entries:
     version: 16.2.1
   - apiVersion: v2
     appVersion: 14.0.2
-    created: "2026-11-29T11:15:10.157521488Z"
+    created: "2026-12-09T15:44:49.248984588Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -615,7 +615,7 @@ entries:
     version: 16.2.0
   - apiVersion: v2
     appVersion: 14.0.2
-    created: "2026-11-29T11:15:10.153965913Z"
+    created: "2026-12-09T15:44:49.246902322Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -649,7 +649,7 @@ entries:
     version: 16.1.0
   - apiVersion: v2
     appVersion: 14.0.2
-    created: "2026-11-29T11:15:10.15110937Z"
+    created: "2026-12-09T15:44:49.244817112Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -683,7 +683,7 @@ entries:
     version: 16.0.2
   - apiVersion: v2
     appVersion: 14.0.1
-    created: "2026-11-29T11:15:10.148598534Z"
+    created: "2026-12-09T15:44:49.241966495Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -717,7 +717,7 @@ entries:
     version: 16.0.1
   - apiVersion: v2
     appVersion: 14.0.0
-    created: "2026-11-29T11:15:10.144977564Z"
+    created: "2026-12-09T15:44:49.239959132Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -751,7 +751,7 @@ entries:
     version: 16.0.0
   - apiVersion: v2
     appVersion: 13.0.4
-    created: "2026-11-29T11:15:10.142477298Z"
+    created: "2026-12-09T15:44:49.237938168Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -785,7 +785,7 @@ entries:
     version: 15.1.0
   - apiVersion: v2
     appVersion: 13.0.4
-    created: "2026-11-29T11:15:10.139921487Z"
+    created: "2026-12-09T15:44:49.234883413Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -819,7 +819,7 @@ entries:
     version: 15.0.4
   - apiVersion: v2
     appVersion: 13.0.3
-    created: "2026-11-29T11:15:10.13597351Z"
+    created: "2026-12-09T15:44:49.232897142Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -853,7 +853,7 @@ entries:
     version: 15.0.3
   - apiVersion: v2
     appVersion: 13.0.2
-    created: "2026-11-29T11:15:10.133452325Z"
+    created: "2026-12-09T15:44:49.230855166Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -887,7 +887,7 @@ entries:
     version: 15.0.2
   - apiVersion: v2
     appVersion: 13.0.1
-    created: "2026-11-29T11:15:10.13009046Z"
+    created: "2026-12-09T15:44:49.227998876Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -921,7 +921,7 @@ entries:
     version: 15.0.1
   - apiVersion: v2
     appVersion: 13.0.0
-    created: "2026-11-29T11:15:10.126293374Z"
+    created: "2026-12-09T15:44:49.225828346Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -955,7 +955,7 @@ entries:
     version: 15.0.0
   - apiVersion: v2
     appVersion: 12.0.4
-    created: "2026-11-29T11:15:10.123810792Z"
+    created: "2026-12-09T15:44:49.223713221Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -989,7 +989,7 @@ entries:
     version: 14.0.4
   - apiVersion: v2
     appVersion: 12.0.4
-    created: "2026-11-29T11:15:10.121185017Z"
+    created: "2026-12-09T15:44:49.220452274Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -1023,7 +1023,7 @@ entries:
     version: 14.0.3
   - apiVersion: v2
     appVersion: 12.0.3
-    created: "2026-11-29T11:15:10.116455773Z"
+    created: "2026-12-09T15:44:49.218282585Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -1057,7 +1057,7 @@ entries:
     version: 14.0.2
   - apiVersion: v2
     appVersion: 12.0.2
-    created: "2026-11-29T11:15:10.113502536Z"
+    created: "2026-12-09T15:44:49.21624061Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -1091,7 +1091,7 @@ entries:
     version: 14.0.1
   - apiVersion: v2
     appVersion: 12.0.1
-    created: "2026-11-29T11:15:10.110810846Z"
+    created: "2026-12-09T15:44:49.214218875Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -1125,7 +1125,7 @@ entries:
     version: 14.0.0
   - apiVersion: v2
     appVersion: 12.0.1
-    created: "2026-11-29T11:15:10.108231319Z"
+    created: "2026-12-09T15:44:49.212125132Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -1173,7 +1173,7 @@ entries:
     version: 13.0.1
   - apiVersion: v2
     appVersion: 12.0.0
-    created: "2026-11-29T11:15:10.083537558Z"
+    created: "2026-12-09T15:44:49.192872703Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -1221,7 +1221,7 @@ entries:
     version: 13.0.0
   - apiVersion: v2
     appVersion: 11.0.3
-    created: "2026-11-29T11:15:10.060181038Z"
+    created: "2026-12-09T15:44:49.174475332Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -1269,7 +1269,7 @@ entries:
     version: 12.5.4
   - apiVersion: v2
     appVersion: 11.0.2
-    created: "2026-11-29T11:15:10.035051641Z"
+    created: "2026-12-09T15:44:49.155089626Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -1317,7 +1317,7 @@ entries:
     version: 12.5.3
   - apiVersion: v2
     appVersion: 11.0.2
-    created: "2026-11-29T11:15:10.010454304Z"
+    created: "2026-12-09T15:44:49.135762244Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -1365,7 +1365,7 @@ entries:
     version: 12.5.2
   - apiVersion: v2
     appVersion: 11.0.1
-    created: "2026-11-29T11:15:09.984771327Z"
+    created: "2026-12-09T15:44:49.116681495Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -1413,7 +1413,7 @@ entries:
     version: 12.5.1
   - apiVersion: v2
     appVersion: 11.0.1
-    created: "2026-11-29T11:15:09.959937479Z"
+    created: "2026-12-09T15:44:49.098073425Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -1461,7 +1461,7 @@ entries:
     version: 12.5.0
   - apiVersion: v2
     appVersion: 11.0.1
-    created: "2026-11-29T11:15:09.935858918Z"
+    created: "2026-12-09T15:44:49.078971118Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -1509,7 +1509,7 @@ entries:
     version: 12.4.1
   - apiVersion: v2
     appVersion: 11.0.1
-    created: "2026-11-29T11:15:09.911452413Z"
+    created: "2026-12-09T15:44:49.060498888Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -1557,7 +1557,7 @@ entries:
     version: 12.4.0
   - apiVersion: v2
     appVersion: 11.0.1
-    created: "2026-11-29T11:15:09.887256308Z"
+    created: "2026-12-09T15:44:49.036453978Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -1605,7 +1605,7 @@ entries:
     version: 12.3.1
   - apiVersion: v2
     appVersion: 11.0.0
-    created: "2026-11-29T11:15:09.863850439Z"
+    created: "2026-12-09T15:44:49.017585806Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -1653,7 +1653,7 @@ entries:
     version: 12.3.0
   - apiVersion: v2
     appVersion: 11.0.0
-    created: "2026-11-29T11:15:09.840469255Z"
+    created: "2026-12-09T15:44:48.999287573Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -1701,7 +1701,7 @@ entries:
     version: 12.2.0
   - apiVersion: v2
     appVersion: 11.0.0
-    created: "2026-11-29T11:15:09.817025973Z"
+    created: "2026-12-09T15:44:48.981150991Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -1749,7 +1749,7 @@ entries:
     version: 12.1.0
   - apiVersion: v2
     appVersion: 11.0.0
-    created: "2026-11-29T11:15:09.792701372Z"
+    created: "2026-12-09T15:44:48.962371426Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -1797,7 +1797,7 @@ entries:
     version: 12.0.0
   - apiVersion: v2
     appVersion: 10.0.3
-    created: "2026-11-29T11:15:09.768924114Z"
+    created: "2026-12-09T15:44:48.944319371Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -1845,7 +1845,7 @@ entries:
     version: 11.0.5
   - apiVersion: v2
     appVersion: 10.0.2
-    created: "2026-11-29T11:15:09.744880469Z"
+    created: "2026-12-09T15:44:48.926189855Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -1893,7 +1893,7 @@ entries:
     version: 11.0.4
   - apiVersion: v2
     appVersion: 10.0.1
-    created: "2026-11-29T11:15:09.721326745Z"
+    created: "2026-12-09T15:44:48.907966756Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -1941,7 +1941,7 @@ entries:
     version: 11.0.3
   - apiVersion: v2
     appVersion: 10.0.1
-    created: "2026-11-29T11:15:09.696067069Z"
+    created: "2026-12-09T15:44:48.888436853Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -1989,7 +1989,7 @@ entries:
     version: 11.0.2
   - apiVersion: v2
     appVersion: 10.0.0
-    created: "2026-11-29T11:15:09.670165227Z"
+    created: "2026-12-09T15:44:48.868493084Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -2037,7 +2037,7 @@ entries:
     version: 11.0.1
   - apiVersion: v2
     appVersion: 10.0.0
-    created: "2026-11-29T11:15:09.647995868Z"
+    created: "2026-12-09T15:44:48.850267157Z"
     dependencies:
     - name: common
       repository: oci://ghcr.io/visualon/bitnamicharts
@@ -2085,7 +2085,7 @@ entries:
     version: 11.0.0
   - apiVersion: v2
     appVersion: 9.0.3
-    created: "2026-11-29T11:15:09.624799395Z"
+    created: "2026-12-09T15:44:48.830986035Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2133,7 +2133,7 @@ entries:
     version: 10.1.2
   - apiVersion: v2
     appVersion: 9.0.2
-    created: "2026-11-29T11:15:09.602009396Z"
+    created: "2026-12-09T15:44:48.813063566Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2181,7 +2181,7 @@ entries:
     version: 10.1.1
   - apiVersion: v2
     appVersion: 9.0.1
-    created: "2026-11-29T11:15:09.578432918Z"
+    created: "2026-12-09T15:44:48.795146274Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2229,7 +2229,7 @@ entries:
     version: 10.1.0
   - apiVersion: v2
     appVersion: 9.0.1
-    created: "2026-11-29T11:15:09.55447162Z"
+    created: "2026-12-09T15:44:48.778239109Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2277,7 +2277,7 @@ entries:
     version: 10.0.2
   - apiVersion: v2
     appVersion: 9.0.1
-    created: "2026-11-29T11:15:09.533262287Z"
+    created: "2026-12-09T15:44:48.76020415Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2325,7 +2325,7 @@ entries:
     version: 10.0.1
   - apiVersion: v2
     appVersion: 9.0.0
-    created: "2026-11-29T11:15:09.509887546Z"
+    created: "2026-12-09T15:44:48.741417896Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2373,7 +2373,7 @@ entries:
     version: 10.0.0
   - apiVersion: v2
     appVersion: 8.0.3
-    created: "2026-11-29T11:15:11.30243896Z"
+    created: "2026-12-09T15:44:50.132796203Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2421,7 +2421,7 @@ entries:
     version: 9.0.0
   - apiVersion: v2
     appVersion: 8.0.3
-    created: "2026-11-29T11:15:11.278843552Z"
+    created: "2026-12-09T15:44:50.114045482Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2464,7 +2464,7 @@ entries:
     version: 8.2.3
   - apiVersion: v2
     appVersion: 8.0.3
-    created: "2026-11-29T11:15:11.25486308Z"
+    created: "2026-12-09T15:44:50.095242032Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2507,7 +2507,7 @@ entries:
     version: 8.2.2
   - apiVersion: v2
     appVersion: 8.0.2
-    created: "2026-11-29T11:15:11.232494702Z"
+    created: "2026-12-09T15:44:50.078674375Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2550,7 +2550,7 @@ entries:
     version: 8.2.1
   - apiVersion: v2
     appVersion: 8.0.1
-    created: "2026-11-29T11:15:11.2076Z"
+    created: "2026-12-09T15:44:50.062887066Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2593,7 +2593,7 @@ entries:
     version: 8.2.0
   - apiVersion: v2
     appVersion: 8.0.1
-    created: "2026-11-29T11:15:11.186403761Z"
+    created: "2026-12-09T15:44:50.045452264Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2636,7 +2636,7 @@ entries:
     version: 8.1.2
   - apiVersion: v2
     appVersion: 8.0.1
-    created: "2026-11-29T11:15:11.1632133Z"
+    created: "2026-12-09T15:44:50.028028799Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2679,7 +2679,7 @@ entries:
     version: 8.1.1
   - apiVersion: v2
     appVersion: 8.0.0
-    created: "2026-11-29T11:15:11.140286466Z"
+    created: "2026-12-09T15:44:50.011206447Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2722,7 +2722,7 @@ entries:
     version: 8.1.0
   - apiVersion: v2
     appVersion: 8.0.0
-    created: "2026-11-29T11:15:11.116080468Z"
+    created: "2026-12-09T15:44:49.994103636Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2761,7 +2761,7 @@ entries:
     version: 8.0.1
   - apiVersion: v2
     appVersion: 8.0.0
-    created: "2026-11-29T11:15:11.099873714Z"
+    created: "2026-12-09T15:44:49.981141977Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2800,7 +2800,7 @@ entries:
     version: 8.0.0
   - apiVersion: v2
     appVersion: 7.0.16
-    created: "2026-11-29T11:15:10.947155958Z"
+    created: "2026-12-09T15:44:49.862373173Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2839,7 +2839,7 @@ entries:
     version: 7.1.14
   - apiVersion: v2
     appVersion: 7.0.15
-    created: "2026-11-29T11:15:10.930932357Z"
+    created: "2026-12-09T15:44:49.849122397Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2878,7 +2878,7 @@ entries:
     version: 7.1.13
   - apiVersion: v2
     appVersion: 7.0.15
-    created: "2026-11-29T11:15:10.913410061Z"
+    created: "2026-12-09T15:44:49.836182972Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2917,7 +2917,7 @@ entries:
     version: 7.1.12
   - apiVersion: v2
     appVersion: 7.0.15
-    created: "2026-11-29T11:15:10.896075801Z"
+    created: "2026-12-09T15:44:49.822691532Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2956,7 +2956,7 @@ entries:
     version: 7.1.11
   - apiVersion: v2
     appVersion: 7.0.14
-    created: "2026-11-29T11:15:10.880264252Z"
+    created: "2026-12-09T15:44:49.809324005Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2995,7 +2995,7 @@ entries:
     version: 7.1.10
   - apiVersion: v2
     appVersion: 7.0.13
-    created: "2026-11-29T11:15:11.082698235Z"
+    created: "2026-12-09T15:44:49.968659086Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3034,7 +3034,7 @@ entries:
     version: 7.1.9
   - apiVersion: v2
     appVersion: 7.0.13
-    created: "2026-11-29T11:15:11.066201046Z"
+    created: "2026-12-09T15:44:49.955625724Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3073,7 +3073,7 @@ entries:
     version: 7.1.8
   - apiVersion: v2
     appVersion: 7.0.12
-    created: "2026-11-29T11:15:11.048725987Z"
+    created: "2026-12-09T15:44:49.943142649Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3112,7 +3112,7 @@ entries:
     version: 7.1.7
   - apiVersion: v2
     appVersion: 7.0.12
-    created: "2026-11-29T11:15:11.031282046Z"
+    created: "2026-12-09T15:44:49.929978464Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3151,7 +3151,7 @@ entries:
     version: 7.1.6
   - apiVersion: v2
     appVersion: 7.0.11
-    created: "2026-11-29T11:15:11.014516111Z"
+    created: "2026-12-09T15:44:49.917123451Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3190,7 +3190,7 @@ entries:
     version: 7.1.5
   - apiVersion: v2
     appVersion: 7.0.10
-    created: "2026-11-29T11:15:10.997711119Z"
+    created: "2026-12-09T15:44:49.902879479Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3229,7 +3229,7 @@ entries:
     version: 7.1.4
   - apiVersion: v2
     appVersion: 7.0.10
-    created: "2026-11-29T11:15:10.981953294Z"
+    created: "2026-12-09T15:44:49.888611081Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3268,7 +3268,7 @@ entries:
     version: 7.1.3
   - apiVersion: v2
     appVersion: 7.0.9
-    created: "2026-11-29T11:15:10.964372641Z"
+    created: "2026-12-09T15:44:49.875239929Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3307,7 +3307,7 @@ entries:
     version: 7.1.2
   - apiVersion: v2
     appVersion: 7.0.8
-    created: "2026-11-29T11:15:10.862621001Z"
+    created: "2026-12-09T15:44:49.79570629Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3346,7 +3346,7 @@ entries:
     version: 7.1.1
   - apiVersion: v2
     appVersion: 7.0.7
-    created: "2026-11-29T11:15:10.845368441Z"
+    created: "2026-12-09T15:44:49.782675191Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3385,7 +3385,7 @@ entries:
     version: 7.1.0
   - apiVersion: v2
     appVersion: 7.0.7
-    created: "2026-11-29T11:15:10.829162853Z"
+    created: "2026-12-09T15:44:49.769822051Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3424,7 +3424,7 @@ entries:
     version: 7.0.7
   - apiVersion: v2
     appVersion: 7.0.7
-    created: "2026-11-29T11:15:10.812498631Z"
+    created: "2026-12-09T15:44:49.756955822Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3463,7 +3463,7 @@ entries:
     version: 7.0.6
   - apiVersion: v2
     appVersion: 7.0.7
-    created: "2026-11-29T11:15:10.796271151Z"
+    created: "2026-12-09T15:44:49.74415425Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3502,7 +3502,7 @@ entries:
     version: 7.0.5
   - apiVersion: v2
     appVersion: 7.0.6
-    created: "2026-11-29T11:15:10.778395805Z"
+    created: "2026-12-09T15:44:49.731133096Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3541,7 +3541,7 @@ entries:
     version: 7.0.4
   - apiVersion: v2
     appVersion: 7.0.5
-    created: "2026-11-29T11:15:10.761362855Z"
+    created: "2026-12-09T15:44:49.717041996Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3580,7 +3580,7 @@ entries:
     version: 7.0.3
   - apiVersion: v2
     appVersion: 7.0.5
-    created: "2026-11-29T11:15:10.744950906Z"
+    created: "2026-12-09T15:44:49.703224769Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3619,7 +3619,7 @@ entries:
     version: 7.0.2
   - apiVersion: v2
     appVersion: 7.0.4
-    created: "2026-11-29T11:15:10.727618122Z"
+    created: "2026-12-09T15:44:49.68981282Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3658,7 +3658,7 @@ entries:
     version: 7.0.1
   - apiVersion: v2
     appVersion: 7.0.3
-    created: "2026-11-29T11:15:10.711783265Z"
+    created: "2026-12-09T15:44:49.677131294Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3697,7 +3697,7 @@ entries:
     version: 7.0.0
   - apiVersion: v2
     appVersion: 7.0.3
-    created: "2026-11-29T11:15:10.69488565Z"
+    created: "2026-12-09T15:44:49.663537135Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3736,7 +3736,7 @@ entries:
     version: 6.1.1
   - apiVersion: v2
     appVersion: 7.0.3
-    created: "2026-11-29T11:15:10.678397013Z"
+    created: "2026-12-09T15:44:49.650915895Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3775,7 +3775,7 @@ entries:
     version: 6.1.0
   - apiVersion: v2
     appVersion: 7.0.3
-    created: "2026-11-29T11:15:10.660866323Z"
+    created: "2026-12-09T15:44:49.637205841Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3814,7 +3814,7 @@ entries:
     version: 6.0.8
   - apiVersion: v2
     appVersion: 7.0.3
-    created: "2026-11-29T11:15:10.643557617Z"
+    created: "2026-12-09T15:44:49.623748002Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3853,7 +3853,7 @@ entries:
     version: 6.0.7
   - apiVersion: v2
     appVersion: 7.0.2
-    created: "2026-11-29T11:15:10.627355305Z"
+    created: "2026-12-09T15:44:49.610551864Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3892,7 +3892,7 @@ entries:
     version: 6.0.6
   - apiVersion: v2
     appVersion: 7.0.2
-    created: "2026-11-29T11:15:10.609646058Z"
+    created: "2026-12-09T15:44:49.59800374Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3931,7 +3931,7 @@ entries:
     version: 6.0.5
   - apiVersion: v2
     appVersion: 7.0.1
-    created: "2026-11-29T11:15:10.592441813Z"
+    created: "2026-12-09T15:44:49.585060143Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -3970,7 +3970,7 @@ entries:
     version: 6.0.3
   - apiVersion: v2
     appVersion: 7.0.1
-    created: "2026-11-29T11:15:10.575396011Z"
+    created: "2026-12-09T15:44:49.572418979Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4009,7 +4009,7 @@ entries:
     version: 6.0.2
   - apiVersion: v2
     appVersion: 7.0.1
-    created: "2026-11-29T11:15:10.55897427Z"
+    created: "2026-12-09T15:44:49.559078136Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4048,7 +4048,7 @@ entries:
     version: 6.0.1
   - apiVersion: v2
     appVersion: 7.0.0
-    created: "2026-11-29T11:15:10.542006736Z"
+    created: "2026-12-09T15:44:49.546140439Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4087,7 +4087,7 @@ entries:
     version: 6.0.0
   - apiVersion: v2
     appVersion: 1.21.11-2
-    created: "2026-11-29T11:15:10.526385798Z"
+    created: "2026-12-09T15:44:49.534207585Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4126,7 +4126,7 @@ entries:
     version: 5.1.3
   - apiVersion: v2
     appVersion: 1.21.11-2
-    created: "2026-11-29T11:15:10.509507369Z"
+    created: "2026-12-09T15:44:49.52079897Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4165,7 +4165,7 @@ entries:
     version: 5.1.2
   - apiVersion: v2
     appVersion: 1.21.11-1
-    created: "2026-11-29T11:15:10.492538055Z"
+    created: "2026-12-09T15:44:49.507912991Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4204,7 +4204,7 @@ entries:
     version: 5.1.1
   - apiVersion: v2
     appVersion: 1.21.11-1
-    created: "2026-11-29T11:15:10.475181228Z"
+    created: "2026-12-09T15:44:49.495669237Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4243,7 +4243,7 @@ entries:
     version: 5.1.0
   - apiVersion: v2
     appVersion: 1.21.11-1
-    created: "2026-11-29T11:15:10.45745996Z"
+    created: "2026-12-09T15:44:49.481832245Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4282,7 +4282,7 @@ entries:
     version: 5.0.5
   - apiVersion: v2
     appVersion: 1.21.11-0
-    created: "2026-11-29T11:15:10.437833047Z"
+    created: "2026-12-09T15:44:49.468848167Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4321,7 +4321,7 @@ entries:
     version: 5.0.4
   - apiVersion: v2
     appVersion: 1.21.10-0
-    created: "2026-11-29T11:15:10.421979394Z"
+    created: "2026-12-09T15:44:49.456540472Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4360,7 +4360,7 @@ entries:
     version: 5.0.3
   - apiVersion: v2
     appVersion: 1.21.8-0
-    created: "2026-11-29T11:15:10.404014148Z"
+    created: "2026-12-09T15:44:49.443144621Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4399,7 +4399,7 @@ entries:
     version: 5.0.2
   - apiVersion: v2
     appVersion: 1.21.8-0
-    created: "2026-11-29T11:15:10.3878768Z"
+    created: "2026-12-09T15:44:49.4302441Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4438,7 +4438,7 @@ entries:
     version: 5.0.1
   - apiVersion: v2
     appVersion: 1.21.7-0
-    created: "2026-11-29T11:15:10.371125322Z"
+    created: "2026-12-09T15:44:49.418445613Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4477,7 +4477,7 @@ entries:
     version: 5.0.0
   - apiVersion: v2
     appVersion: 1.21.7-0
-    created: "2026-11-29T11:15:10.35484815Z"
+    created: "2026-12-09T15:44:49.405460003Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4516,7 +4516,7 @@ entries:
     version: 4.0.3
   - apiVersion: v2
     appVersion: 1.21.7-0
-    created: "2026-11-29T11:15:10.338796732Z"
+    created: "2026-12-09T15:44:49.393513614Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4555,7 +4555,7 @@ entries:
     version: 4.0.2
   - apiVersion: v2
     appVersion: 1.21.6-0
-    created: "2026-11-29T11:15:10.322357779Z"
+    created: "2026-12-09T15:44:49.381180655Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4594,7 +4594,7 @@ entries:
     version: 4.0.1
   - apiVersion: v2
     appVersion: 1.21.5-0
-    created: "2026-11-29T11:15:10.306872804Z"
+    created: "2026-12-09T15:44:49.367727383Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4633,7 +4633,7 @@ entries:
     version: 4.0.0
   - apiVersion: v2
     appVersion: 1.21.5-0
-    created: "2026-11-29T11:15:10.290639237Z"
+    created: "2026-12-09T15:44:49.354765709Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4672,7 +4672,7 @@ entries:
     version: 3.0.3
   - apiVersion: v2
     appVersion: 1.21.5-0
-    created: "2026-11-29T11:15:10.275323462Z"
+    created: "2026-12-09T15:44:49.341703994Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4711,7 +4711,7 @@ entries:
     version: 3.0.2
   - apiVersion: v2
     appVersion: 1.21.5-0
-    created: "2026-11-29T11:15:10.259493291Z"
+    created: "2026-12-09T15:44:49.329845948Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4750,7 +4750,7 @@ entries:
     version: 3.0.1
   - apiVersion: v2
     appVersion: 1.21.5-0
-    created: "2026-11-29T11:15:10.244619749Z"
+    created: "2026-12-09T15:44:49.317449828Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4789,7 +4789,7 @@ entries:
     version: 3.0.0
   - apiVersion: v2
     appVersion: 1.21.5-0
-    created: "2026-11-29T11:15:10.228255124Z"
+    created: "2026-12-09T15:44:49.305103744Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4828,7 +4828,7 @@ entries:
     version: 2.0.0
   - apiVersion: v2
     appVersion: 1.21.5-0
-    created: "2026-11-29T11:15:09.485927031Z"
+    created: "2026-12-09T15:44:48.724433759Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4867,7 +4867,7 @@ entries:
     version: 1.1.7
   - apiVersion: v2
     appVersion: 1.21.4-0
-    created: "2026-11-29T11:15:09.469637241Z"
+    created: "2026-12-09T15:44:48.712250306Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4906,7 +4906,7 @@ entries:
     version: 1.1.6
   - apiVersion: v2
     appVersion: 1.21.4-0
-    created: "2026-11-29T11:15:09.453649129Z"
+    created: "2026-12-09T15:44:48.699880612Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4945,7 +4945,7 @@ entries:
     version: 1.1.5
   - apiVersion: v2
     appVersion: 1.21.4-0
-    created: "2026-11-29T11:15:09.437647761Z"
+    created: "2026-12-09T15:44:48.687368482Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -4984,7 +4984,7 @@ entries:
     version: 1.1.4
   - apiVersion: v2
     appVersion: 1.21.4-0
-    created: "2026-11-29T11:15:09.421915705Z"
+    created: "2026-12-09T15:44:48.675184708Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -5023,7 +5023,7 @@ entries:
     version: 1.1.3
   - apiVersion: v2
     appVersion: 1.21.4-0
-    created: "2026-11-29T11:15:09.406610145Z"
+    created: "2026-12-09T15:44:48.662856522Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -5062,7 +5062,7 @@ entries:
     version: 1.1.2
   - apiVersion: v2
     appVersion: 1.21.4-0
-    created: "2026-11-29T11:15:09.390365164Z"
+    created: "2026-12-09T15:44:48.651012081Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -5101,7 +5101,7 @@ entries:
     version: 1.1.1
   - apiVersion: v2
     appVersion: 1.21.4-0
-    created: "2026-11-29T11:15:09.374405624Z"
+    created: "2026-12-09T15:44:48.638415759Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -5140,7 +5140,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: 1.21.3-0
-    created: "2026-11-29T11:15:09.35936929Z"
+    created: "2026-12-09T15:44:48.626318171Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -5179,7 +5179,7 @@ entries:
     version: 1.0.4
   - apiVersion: v2
     appVersion: 1.21.3-0
-    created: "2026-11-29T11:15:09.344359302Z"
+    created: "2026-12-09T15:44:48.614908912Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -5218,7 +5218,7 @@ entries:
     version: 1.0.3
   - apiVersion: v2
     appVersion: 1.21.2-1
-    created: "2026-11-29T11:15:09.329440049Z"
+    created: "2026-12-09T15:44:48.603056164Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -5257,7 +5257,7 @@ entries:
     version: 1.0.2
   - apiVersion: v2
     appVersion: 1.21.2-1
-    created: "2026-11-29T11:15:09.31392511Z"
+    created: "2026-12-09T15:44:48.591374739Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -5296,7 +5296,7 @@ entries:
     version: 1.0.1
   - apiVersion: v2
     appVersion: 1.21.2-0
-    created: "2026-11-29T11:15:09.298880248Z"
+    created: "2026-12-09T15:44:48.579707811Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -5335,7 +5335,7 @@ entries:
     version: 1.0.0
   - apiVersion: v2
     appVersion: 1.21.1-0
-    created: "2026-11-29T11:15:08.952255279Z"
+    created: "2026-12-09T15:44:48.312848762Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -5374,7 +5374,7 @@ entries:
     version: 0.16.2
   - apiVersion: v2
     appVersion: 1.21.1-0
-    created: "2026-11-29T11:15:08.936462199Z"
+    created: "2026-12-09T15:44:48.301270247Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -5413,7 +5413,7 @@ entries:
     version: 0.16.1
   - apiVersion: v2
     appVersion: 1.21.1-0
-    created: "2026-11-29T11:15:08.92158758Z"
+    created: "2026-12-09T15:44:48.289497845Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -5452,7 +5452,7 @@ entries:
     version: 0.16.0
   - apiVersion: v2
     appVersion: 1.21.1-0
-    created: "2026-11-29T11:15:08.898909319Z"
+    created: "2026-12-09T15:44:48.272192869Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -5487,7 +5487,7 @@ entries:
     version: 0.15.0
   - apiVersion: v2
     appVersion: 1.20.5-0
-    created: "2026-11-29T11:15:08.884158953Z"
+    created: "2026-12-09T15:44:48.26131933Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -5522,7 +5522,7 @@ entries:
     version: 0.14.0
   - apiVersion: v2
     appVersion: 1.20.5-0
-    created: "2026-11-29T11:15:08.869524557Z"
+    created: "2026-12-09T15:44:48.25059722Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -5557,7 +5557,7 @@ entries:
     version: 0.13.0
   - apiVersion: v2
     appVersion: 1.20.4-1
-    created: "2026-11-29T11:15:08.856392144Z"
+    created: "2026-12-09T15:44:48.24067619Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -5592,7 +5592,7 @@ entries:
     version: 0.12.1
   - apiVersion: v2
     appVersion: 1.20.4-0
-    created: "2026-11-29T11:15:08.843329163Z"
+    created: "2026-12-09T15:44:48.230663852Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -5627,7 +5627,7 @@ entries:
     version: 0.12.0
   - apiVersion: v2
     appVersion: 1.20.3-0
-    created: "2026-11-29T11:15:08.830098402Z"
+    created: "2026-12-09T15:44:48.220432419Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -5662,7 +5662,7 @@ entries:
     version: 0.11.1
   - apiVersion: v2
     appVersion: 1.20.3-0
-    created: "2026-11-29T11:15:08.817226127Z"
+    created: "2026-12-09T15:44:48.210405594Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -5697,7 +5697,7 @@ entries:
     version: 0.11.0
   - apiVersion: v2
     appVersion: 1.20.2-0
-    created: "2026-11-29T11:15:08.804071451Z"
+    created: "2026-12-09T15:44:48.199547363Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -5732,7 +5732,7 @@ entries:
     version: 0.10.1
   - apiVersion: v2
     appVersion: 1.20.1-0
-    created: "2026-11-29T11:15:08.790601426Z"
+    created: "2026-12-09T15:44:48.190086549Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -5767,7 +5767,7 @@ entries:
     version: 0.10.0
   - apiVersion: v2
     appVersion: 1.19.4-0
-    created: "2026-11-29T11:15:09.28334365Z"
+    created: "2026-12-09T15:44:48.568723836Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -5802,7 +5802,7 @@ entries:
     version: 0.9.3
   - apiVersion: v2
     appVersion: 1.19.4-0
-    created: "2026-11-29T11:15:09.27105521Z"
+    created: "2026-12-09T15:44:48.559090335Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -5837,7 +5837,7 @@ entries:
     version: 0.9.2
   - apiVersion: v2
     appVersion: 1.19.4-0
-    created: "2026-11-29T11:15:09.258851443Z"
+    created: "2026-12-09T15:44:48.549596977Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -5872,7 +5872,7 @@ entries:
     version: 0.9.1
   - apiVersion: v2
     appVersion: 1.19.4-0
-    created: "2026-11-29T11:15:09.246728243Z"
+    created: "2026-12-09T15:44:48.540150714Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -5907,7 +5907,7 @@ entries:
     version: 0.9.0
   - apiVersion: v2
     appVersion: 1.19.4-0
-    created: "2026-11-29T11:15:09.234599369Z"
+    created: "2026-12-09T15:44:48.530624306Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -5942,7 +5942,7 @@ entries:
     version: 0.8.6
   - apiVersion: v2
     appVersion: 1.19.3-0
-    created: "2026-11-29T11:15:09.222214912Z"
+    created: "2026-12-09T15:44:48.521001967Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -5977,7 +5977,7 @@ entries:
     version: 0.8.5
   - apiVersion: v2
     appVersion: 1.19.3-0
-    created: "2026-11-29T11:15:09.210032661Z"
+    created: "2026-12-09T15:44:48.510831681Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -6012,7 +6012,7 @@ entries:
     version: 0.8.4
   - apiVersion: v2
     appVersion: 1.19.3-0
-    created: "2026-11-29T11:15:09.197585023Z"
+    created: "2026-12-09T15:44:48.50101951Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -6047,7 +6047,7 @@ entries:
     version: 0.8.3
   - apiVersion: v2
     appVersion: 1.19.3-0
-    created: "2026-11-29T11:15:09.185329905Z"
+    created: "2026-12-09T15:44:48.491993914Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -6082,7 +6082,7 @@ entries:
     version: 0.8.2
   - apiVersion: v2
     appVersion: 1.19.3-0
-    created: "2026-11-29T11:15:09.172355776Z"
+    created: "2026-12-09T15:44:48.482988988Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -6117,7 +6117,7 @@ entries:
     version: 0.8.1
   - apiVersion: v2
     appVersion: 1.19.3-0
-    created: "2026-11-29T11:15:09.158739756Z"
+    created: "2026-12-09T15:44:48.473083436Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -6152,7 +6152,7 @@ entries:
     version: 0.8.0
   - apiVersion: v2
     appVersion: 1.19.3-0
-    created: "2026-11-29T11:15:09.147009965Z"
+    created: "2026-12-09T15:44:48.464027088Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -6187,7 +6187,7 @@ entries:
     version: 0.7.3
   - apiVersion: v2
     appVersion: 1.19.3-0
-    created: "2026-11-29T11:15:09.135402232Z"
+    created: "2026-12-09T15:44:48.454990345Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -6222,7 +6222,7 @@ entries:
     version: 0.7.2
   - apiVersion: v2
     appVersion: 1.19.2-0
-    created: "2026-11-29T11:15:09.123732635Z"
+    created: "2026-12-09T15:44:48.445122049Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -6257,7 +6257,7 @@ entries:
     version: 0.7.1
   - apiVersion: v2
     appVersion: 1.19.1-0
-    created: "2026-11-29T11:15:09.111699565Z"
+    created: "2026-12-09T15:44:48.435091534Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -6292,7 +6292,7 @@ entries:
     version: 0.7.0
   - apiVersion: v2
     appVersion: 1.19.0-3
-    created: "2026-11-29T11:15:09.099793952Z"
+    created: "2026-12-09T15:44:48.425901078Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -6327,7 +6327,7 @@ entries:
     version: 0.6.1
   - apiVersion: v2
     appVersion: 1.19.0-2
-    created: "2026-11-29T11:15:09.087547368Z"
+    created: "2026-12-09T15:44:48.416488356Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -6362,7 +6362,7 @@ entries:
     version: 0.6.0
   - apiVersion: v2
     appVersion: 1.19.0-2
-    created: "2026-11-29T11:15:09.075147591Z"
+    created: "2026-12-09T15:44:48.407685356Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -6405,7 +6405,7 @@ entries:
     version: 0.5.0
   - apiVersion: v2
     appVersion: 1.19.0-2
-    created: "2026-11-29T11:15:09.057315286Z"
+    created: "2026-12-09T15:44:48.394229576Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -6448,7 +6448,7 @@ entries:
     version: 0.4.0
   - apiVersion: v2
     appVersion: 1.18.5-0
-    created: "2026-11-29T11:15:09.04055228Z"
+    created: "2026-12-09T15:44:48.379422584Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -6491,7 +6491,7 @@ entries:
     version: 0.3.3
   - apiVersion: v2
     appVersion: 1.18.5-0
-    created: "2026-11-29T11:15:09.022196367Z"
+    created: "2026-12-09T15:44:48.365305053Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -6534,7 +6534,7 @@ entries:
     version: 0.3.2
   - apiVersion: v2
     appVersion: 1.18.2-1
-    created: "2026-11-29T11:15:09.004163344Z"
+    created: "2026-12-09T15:44:48.351743893Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -6577,7 +6577,7 @@ entries:
     version: 0.3.1
   - apiVersion: v2
     appVersion: 1.18.1-0
-    created: "2026-11-29T11:15:08.984707684Z"
+    created: "2026-12-09T15:44:48.337368228Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -6620,7 +6620,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: 1.18.0-1
-    created: "2026-11-29T11:15:08.965409851Z"
+    created: "2026-12-09T15:44:48.323538407Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -6663,7 +6663,7 @@ entries:
     version: 0.2.0
   - apiVersion: v2
     appVersion: 1.18.0-1
-    created: "2026-11-29T11:15:08.777758295Z"
+    created: "2026-12-09T15:44:48.178828839Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -6706,7 +6706,7 @@ entries:
     version: 0.1.0
   - apiVersion: v2
     appVersion: 1.18.0-1
-    created: "2026-11-29T11:15:08.763703749Z"
+    created: "2026-12-09T15:44:48.168100905Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -6749,7 +6749,7 @@ entries:
     version: 0.0.4
   - apiVersion: v2
     appVersion: 1.18.0-1
-    created: "2026-11-29T11:15:08.754436008Z"
+    created: "2026-12-09T15:44:48.15990704Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -6791,7 +6791,7 @@ entries:
     version: 0.0.3
   - apiVersion: v2
     appVersion: 1.18.0-1
-    created: "2026-11-29T11:15:08.744592245Z"
+    created: "2026-12-09T15:44:48.152479653Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -6833,7 +6833,7 @@ entries:
     version: 0.0.2
   - apiVersion: v2
     appVersion: 1.18.0-1
-    created: "2026-11-29T11:15:08.734474553Z"
+    created: "2026-12-09T15:44:48.145022256Z"
     dependencies:
     - condition: memcached.enabled
       name: memcached
@@ -6885,7 +6885,7 @@ entries:
   gha-runner-scale-set-controller:
   - apiVersion: v2
     appVersion: 0.15.1
-    created: "2026-11-29T11:15:11.427719028Z"
+    created: "2026-12-09T15:44:50.235434981Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: 248807b8ff55fd1a5cc7bb5250558092a162637cfb875ba041eddeeaa51cd747
     home: https://github.com/actions/actions-runner-controller
@@ -6901,7 +6901,7 @@ entries:
     version: 0.15.1
   - apiVersion: v2
     appVersion: 0.15.0
-    created: "2026-11-29T11:15:11.417286565Z"
+    created: "2026-12-09T15:44:50.225782397Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: 102dd3634358aa39cfa45583e8c4f8f3ec9410c1966c9c8c5d3d46750dde0c77
     home: https://github.com/actions/actions-runner-controller
@@ -6917,7 +6917,7 @@ entries:
     version: 0.15.0
   - apiVersion: v2
     appVersion: 0.14.2
-    created: "2026-11-29T11:15:11.406904836Z"
+    created: "2026-12-09T15:44:50.216060979Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: 222763b7edbe57eabe626cda09bb58040ed9c70471d32aab650c8e6825a3d8e7
     home: https://github.com/actions/actions-runner-controller
@@ -6933,7 +6933,7 @@ entries:
     version: 0.14.2
   - apiVersion: v2
     appVersion: 0.14.1
-    created: "2026-11-29T11:15:11.395219448Z"
+    created: "2026-12-09T15:44:50.208058237Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: a8d5fbbca0625fb7d59dab9f75b7a9b187ee904272a744f654e2ad3240802b57
     home: https://github.com/actions/actions-runner-controller
@@ -6949,7 +6949,7 @@ entries:
     version: 0.14.1
   - apiVersion: v2
     appVersion: 0.14.0
-    created: "2026-11-29T11:15:11.384807926Z"
+    created: "2026-12-09T15:44:50.200636338Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: c8c22e5db71baa3b29c72a4b489d65d18288e093a4bb622db21ea6cfd2b74101
     home: https://github.com/actions/actions-runner-controller
@@ -6965,7 +6965,7 @@ entries:
     version: 0.14.0
   - apiVersion: v2
     appVersion: 0.13.1
-    created: "2026-11-29T11:15:11.373967875Z"
+    created: "2026-12-09T15:44:50.191683086Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: 2df9f9c7c25bc79781dfd68f73594262f38277fbfd0e9e870aebace831b8785f
     home: https://github.com/actions/actions-runner-controller
@@ -6981,7 +6981,7 @@ entries:
     version: 0.13.1
   - apiVersion: v2
     appVersion: 0.13.0
-    created: "2026-11-29T11:15:11.36345298Z"
+    created: "2026-12-09T15:44:50.182889905Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: 2df4656eaca459bc6f13619ef388d2d5b06fe5bbaa6cb9b7cc1fd43954b537bc
     home: https://github.com/actions/actions-runner-controller
@@ -6997,7 +6997,7 @@ entries:
     version: 0.13.0
   - apiVersion: v2
     appVersion: 0.12.1
-    created: "2026-11-29T11:15:11.353429771Z"
+    created: "2026-12-09T15:44:50.175036504Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: 8e41ada743585fdc15cb7f9a6e055cce894520ef2138acf27e0235414ccba08d
     home: https://github.com/actions/actions-runner-controller
@@ -7013,7 +7013,7 @@ entries:
     version: 0.12.1
   - apiVersion: v2
     appVersion: 0.12.0
-    created: "2026-11-29T11:15:11.342225599Z"
+    created: "2026-12-09T15:44:50.166210178Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: bc7d8b7b4035c763af08f84717ecbe66fc87495f9bb359e2b2bcadf27378a205
     home: https://github.com/actions/actions-runner-controller
@@ -7029,7 +7029,7 @@ entries:
     version: 0.12.0
   - apiVersion: v2
     appVersion: 0.11.0
-    created: "2026-11-29T11:15:11.32995172Z"
+    created: "2026-12-09T15:44:50.155434197Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: 879c003453e57e6e487a880e0d17a8009988be78a3cc1713a56d88a1de18e5a2
     home: https://github.com/actions/actions-runner-controller
@@ -7045,7 +7045,7 @@ entries:
     version: 0.11.0
   - apiVersion: v2
     appVersion: 0.10.1
-    created: "2026-11-29T11:15:11.319248182Z"
+    created: "2026-12-09T15:44:50.147021165Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: 4711642e049fef1b4e9954499788830628e96e89e86246eaeaa4a912408bc7df
     home: https://github.com/actions/actions-runner-controller
@@ -7061,7 +7061,7 @@ entries:
     version: 0.10.1
   - apiVersion: v2
     appVersion: 0.10.0
-    created: "2026-11-29T11:15:11.310201564Z"
+    created: "2026-12-09T15:44:50.14003805Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: 195046526162e80e27707f90d2aff16823949053fcbff96dbd40806875e03834
     home: https://github.com/actions/actions-runner-controller
@@ -7077,7 +7077,7 @@ entries:
     version: 0.10.0
   - apiVersion: v2
     appVersion: 0.9.3
-    created: "2026-11-29T11:15:11.53080608Z"
+    created: "2026-12-09T15:44:50.315844417Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: fe2d9698a14f34b8ebfb07c7ddad4753e9f10873f4dc36c0d838c91190773641
     home: https://github.com/actions/actions-runner-controller
@@ -7093,7 +7093,7 @@ entries:
     version: 0.9.3
   - apiVersion: v2
     appVersion: 0.9.2
-    created: "2026-11-29T11:15:11.522338954Z"
+    created: "2026-12-09T15:44:50.309559666Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: ab621113b5684bae35736fc63b7ffe83f0aa895672670e9b3a953ea4fc67219d
     home: https://github.com/actions/actions-runner-controller
@@ -7109,7 +7109,7 @@ entries:
     version: 0.9.2
   - apiVersion: v2
     appVersion: 0.9.1
-    created: "2026-11-29T11:15:11.51507255Z"
+    created: "2026-12-09T15:44:50.304433281Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: 294d1843b98e135adabe9bdc6e3eed326655f6b9f76db8fc8255c9d86499ae2d
     home: https://github.com/actions/actions-runner-controller
@@ -7125,7 +7125,7 @@ entries:
     version: 0.9.1
   - apiVersion: v2
     appVersion: 0.9.0
-    created: "2026-11-29T11:15:11.506960991Z"
+    created: "2026-12-09T15:44:50.297041222Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: cce2a0efa8710f71665890426398a6562ff3dbb2b48133b55d85ee885afeff04
     home: https://github.com/actions/actions-runner-controller
@@ -7141,7 +7141,7 @@ entries:
     version: 0.9.0
   - apiVersion: v2
     appVersion: 0.8.3
-    created: "2026-11-29T11:15:11.498128399Z"
+    created: "2026-12-09T15:44:50.290181978Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: 98ce26801a8744840bb34430a62b41ec353e89802c4e323676bb461aad5c511d
     home: https://github.com/actions/actions-runner-controller
@@ -7157,7 +7157,7 @@ entries:
     version: 0.8.3
   - apiVersion: v2
     appVersion: 0.8.2
-    created: "2026-11-29T11:15:11.490724381Z"
+    created: "2026-12-09T15:44:50.284087791Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: 61dc0d70802f0e53743d05ace4b1a5a851772c549a234f928253d9247c690320
     home: https://github.com/actions/actions-runner-controller
@@ -7173,7 +7173,7 @@ entries:
     version: 0.8.2
   - apiVersion: v2
     appVersion: 0.8.1
-    created: "2026-11-29T11:15:11.483289588Z"
+    created: "2026-12-09T15:44:50.277516202Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: 4f513abb52fb89841d9e109672798d659dc155861b7ca14107378c258acacc02
     home: https://github.com/actions/actions-runner-controller
@@ -7189,7 +7189,7 @@ entries:
     version: 0.8.1
   - apiVersion: v2
     appVersion: 0.8.0
-    created: "2026-11-29T11:15:11.476380275Z"
+    created: "2026-12-09T15:44:50.271342203Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: 67e24c6fc8c047534a4e6edc452da15b4891d2efbaa79319a2dda05fcb489464
     home: https://github.com/actions/actions-runner-controller
@@ -7205,7 +7205,7 @@ entries:
     version: 0.8.0
   - apiVersion: v2
     appVersion: 0.7.0
-    created: "2026-11-29T11:15:11.469380866Z"
+    created: "2026-12-09T15:44:50.265587679Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: 7e1927ccf544d69d82b84ecb1e002a8a8ad6c295b207b5d37015918ffa5edd94
     home: https://github.com/actions/actions-runner-controller
@@ -7221,7 +7221,7 @@ entries:
     version: 0.7.0
   - apiVersion: v2
     appVersion: 0.6.1
-    created: "2026-11-29T11:15:11.460752246Z"
+    created: "2026-12-09T15:44:50.260584775Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: 51591802a6b14f5f22f92db668e4a5a80fd196d1343ddb4d4bcbd7a5f89b0d6f
     home: https://github.com/actions/actions-runner-controller
@@ -7237,7 +7237,7 @@ entries:
     version: 0.6.1
   - apiVersion: v2
     appVersion: 0.6.0
-    created: "2026-11-29T11:15:11.452867922Z"
+    created: "2026-12-09T15:44:50.255453517Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: 2f55d5ff6a9b7132edb2a286d47627a45e807d1dbba580c8289627ef1c0c96b5
     home: https://github.com/actions/actions-runner-controller
@@ -7253,7 +7253,7 @@ entries:
     version: 0.6.0
   - apiVersion: v2
     appVersion: 0.5.0
-    created: "2026-11-29T11:15:11.444995299Z"
+    created: "2026-12-09T15:44:50.249762408Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: 50564d2c3718404b212d5f5d5f120b891f7f5ebf5f2d6717a80d39747ea3c492
     home: https://github.com/actions/actions-runner-controller
@@ -7269,7 +7269,7 @@ entries:
     version: 0.5.0
   - apiVersion: v2
     appVersion: 0.4.0
-    created: "2026-11-29T11:15:11.44138209Z"
+    created: "2026-12-09T15:44:50.245993654Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: 663ae5ebd98bfff730357de2eab265bd8f380e6ce7e8b39569fe1aec92f077df
     home: https://github.com/actions/actions-runner-controller
@@ -7285,7 +7285,7 @@ entries:
     version: 0.4.0
   - apiVersion: v2
     appVersion: 0.3.0
-    created: "2026-11-29T11:15:11.436154604Z"
+    created: "2026-12-09T15:44:50.24211943Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: 32c7a488bb5b1bf58785e6cc7070f4715e03fa6714072529e1c94f23b864a7e7
     home: https://github.com/actions/actions-runner-controller
@@ -7301,7 +7301,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: 0.2.0
-    created: "2026-11-29T11:15:11.43261339Z"
+    created: "2026-12-09T15:44:50.239294813Z"
     description: A Helm chart for install actions-runner-controller CRD
     digest: 304dfaa293badcfacfa557490c144fd9e34decc406236dd8a7e803cc47766cc2
     home: https://github.com/actions/actions-runner-controller
@@ -7323,7 +7323,7 @@ entries:
         - "fully specify image tags (#412)"
     apiVersion: v2
     appVersion: v3.2.0
-    created: "2026-11-29T11:15:11.60945814Z"
+    created: "2026-12-09T15:44:50.378299747Z"
     dependencies:
     - name: common
       repository: https://bjw-s-labs.github.io/helm-charts
@@ -7352,7 +7352,7 @@ entries:
         - "deps: update testing dependencies (#404)"
     apiVersion: v2
     appVersion: v3.2.0
-    created: "2026-11-29T11:15:11.601965355Z"
+    created: "2026-12-09T15:44:50.37263658Z"
     dependencies:
     - name: common
       repository: https://bjw-s-labs.github.io/helm-charts
@@ -7386,7 +7386,7 @@ entries:
         - "deps: update testing dependencies (#390)"
     apiVersion: v2
     appVersion: v3.2.0
-    created: "2026-11-29T11:15:11.59401254Z"
+    created: "2026-12-09T15:44:50.366773451Z"
     dependencies:
     - name: common
       repository: https://bjw-s-labs.github.io/helm-charts
@@ -7411,7 +7411,7 @@ entries:
         annotation (#383)"'
     apiVersion: v2
     appVersion: v3.0.0
-    created: "2026-11-29T11:15:11.587186315Z"
+    created: "2026-12-09T15:44:50.361662469Z"
     dependencies:
     - name: common
       repository: https://bjw-s-labs.github.io/helm-charts
@@ -7441,7 +7441,7 @@ entries:
         - update http-repo deprecation notice (#381)
     apiVersion: v2
     appVersion: v3.0.0
-    created: "2026-11-29T11:15:11.581872936Z"
+    created: "2026-12-09T15:44:50.356393028Z"
     dependencies:
     - name: common
       repository: https://bjw-s-labs.github.io/helm-charts
@@ -7467,7 +7467,7 @@ entries:
           description: Dependency updates
     apiVersion: v2
     appVersion: v3.0.0
-    created: "2026-11-29T11:15:11.57471225Z"
+    created: "2026-12-09T15:44:50.351360254Z"
     dependencies:
     - name: common
       repository: https://bjw-s-labs.github.io/helm-charts
@@ -7493,7 +7493,7 @@ entries:
           description: Dependency updates
     apiVersion: v2
     appVersion: v2.6.3
-    created: "2026-11-29T11:15:11.567534752Z"
+    created: "2026-12-09T15:44:50.345607917Z"
     dependencies:
     - name: common
       repository: https://bjw-s-labs.github.io/helm-charts
@@ -7521,7 +7521,7 @@ entries:
           description: Dependency updates
     apiVersion: v2
     appVersion: v2.6.3
-    created: "2026-11-29T11:15:11.559879643Z"
+    created: "2026-12-09T15:44:50.341191254Z"
     dependencies:
     - name: common
       repository: https://bjw-s-labs.github.io/helm-charts
@@ -7549,7 +7549,7 @@ entries:
           description: Dependency updates
     apiVersion: v2
     appVersion: v2.6.3
-    created: "2026-11-29T11:15:11.555093701Z"
+    created: "2026-12-09T15:44:50.337470397Z"
     dependencies:
     - name: common
       repository: https://bjw-s-labs.github.io/helm-charts
@@ -7577,7 +7577,7 @@ entries:
           description: Dependency updates
     apiVersion: v2
     appVersion: v2.0.0
-    created: "2026-11-29T11:15:11.550648722Z"
+    created: "2026-12-09T15:44:50.332956527Z"
     dependencies:
     - name: common
       repository: https://bjw-s-labs.github.io/helm-charts
@@ -7605,7 +7605,7 @@ entries:
           description: Set ML cache env vars
     apiVersion: v2
     appVersion: v2.0.0
-    created: "2026-11-29T11:15:11.544921705Z"
+    created: "2026-12-09T15:44:50.32885493Z"
     dependencies:
     - name: common
       repository: https://bjw-s-labs.github.io/helm-charts
@@ -7633,7 +7633,7 @@ entries:
           description: Small documentation fixes
     apiVersion: v2
     appVersion: v2.0.0
-    created: "2026-11-29T11:15:11.540947728Z"
+    created: "2026-12-09T15:44:50.324902779Z"
     dependencies:
     - name: common
       repository: https://bjw-s-labs.github.io/helm-charts
@@ -7670,7 +7670,7 @@ entries:
           description: Common library dependency update
     apiVersion: v2
     appVersion: v2.0.0
-    created: "2026-11-29T11:15:11.535388458Z"
+    created: "2026-12-09T15:44:50.319610773Z"
     dependencies:
     - name: common
       repository: https://bjw-s-labs.github.io/helm-charts
@@ -7698,7 +7698,7 @@ entries:
           description: Made chart available through OCI repository
     apiVersion: v2
     appVersion: v2.0.0
-    created: "2026-11-29T11:15:11.643873671Z"
+    created: "2026-12-09T15:44:50.404244131Z"
     dependencies:
     - name: common
       repository: https://bjw-s-labs.github.io/helm-charts
@@ -7726,7 +7726,7 @@ entries:
           description: Made chart available through OCI repository
     apiVersion: v2
     appVersion: v1.119.0
-    created: "2026-11-29T11:15:11.638450166Z"
+    created: "2026-12-09T15:44:50.401202205Z"
     dependencies:
     - name: common
       repository: https://bjw-s-labs.github.io/helm-charts
@@ -7764,7 +7764,7 @@ entries:
           description: Set the deployment strategy to RollingUpdate, which should have been the default all along.
     apiVersion: v2
     appVersion: v1.119.0
-    created: "2026-11-29T11:15:11.624921134Z"
+    created: "2026-12-09T15:44:50.389614728Z"
     dependencies:
     - name: common
       repository: https://bjw-s.github.io/helm-charts
@@ -7818,7 +7818,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 2.36.8
-    created: "2026-11-29T11:15:11.935184882Z"
+    created: "2026-12-09T15:44:50.626186531Z"
     dependencies:
     - condition: valkey.enabled
       name: valkey
@@ -7872,7 +7872,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 2.35.7
-    created: "2026-11-29T11:15:11.932865139Z"
+    created: "2026-12-09T15:44:50.624267271Z"
     dependencies:
     - condition: valkey.enabled
       name: valkey
@@ -7913,7 +7913,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.122.4
-    created: "2026-11-29T11:15:11.930587245Z"
+    created: "2026-12-09T15:44:50.622442704Z"
     dependencies:
     - condition: valkey.enabled
       name: valkey
@@ -7956,7 +7956,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.122.4
-    created: "2026-11-29T11:15:11.927113937Z"
+    created: "2026-12-09T15:44:50.620590256Z"
     dependencies:
     - condition: valkey.enabled
       name: valkey
@@ -7997,7 +7997,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.116.2
-    created: "2026-11-29T11:15:11.924917696Z"
+    created: "2026-12-09T15:44:50.618248838Z"
     dependencies:
     - condition: valkey.enabled
       name: valkey
@@ -8038,7 +8038,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.116.2
-    created: "2026-11-29T11:15:11.858144514Z"
+    created: "2026-12-09T15:44:50.56647974Z"
     dependencies:
     - condition: valkey.enabled
       name: valkey
@@ -8079,7 +8079,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.112.0
-    created: "2026-11-29T11:15:11.850208877Z"
+    created: "2026-12-09T15:44:50.561127843Z"
     dependencies:
     - condition: valkey.enabled
       name: valkey
@@ -8120,7 +8120,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.109.1
-    created: "2026-11-29T11:15:11.842093572Z"
+    created: "2026-12-09T15:44:50.556025614Z"
     dependencies:
     - condition: valkey.enabled
       name: valkey
@@ -8161,7 +8161,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.107.4
-    created: "2026-11-29T11:15:11.834807508Z"
+    created: "2026-12-09T15:44:50.550216508Z"
     dependencies:
     - condition: valkey.enabled
       name: valkey
@@ -8204,7 +8204,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.107.4
-    created: "2026-11-29T11:15:11.827252643Z"
+    created: "2026-12-09T15:44:50.544191714Z"
     dependencies:
     - condition: valkey.enabled
       name: valkey
@@ -8245,7 +8245,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.99.1
-    created: "2026-11-29T11:15:11.820376023Z"
+    created: "2026-12-09T15:44:50.538336778Z"
     dependencies:
     - condition: valkey.enabled
       name: valkey
@@ -8288,7 +8288,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.99.1
-    created: "2026-11-29T11:15:11.917277972Z"
+    created: "2026-12-09T15:44:50.612754216Z"
     dependencies:
     - condition: valkey.enabled
       name: valkey
@@ -8331,7 +8331,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.86.0
-    created: "2026-11-29T11:15:11.910015185Z"
+    created: "2026-12-09T15:44:50.606745328Z"
     dependencies:
     - condition: valkey.enabled
       name: valkey
@@ -8372,7 +8372,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.85.1
-    created: "2026-11-29T11:15:11.902943046Z"
+    created: "2026-12-09T15:44:50.60100895Z"
     dependencies:
     - condition: valkey.enabled
       name: valkey
@@ -8413,7 +8413,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.85.1
-    created: "2026-11-29T11:15:11.895172028Z"
+    created: "2026-12-09T15:44:50.595246909Z"
     dependencies:
     - condition: valkey.enabled
       name: valkey
@@ -8458,7 +8458,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.85.1
-    created: "2026-11-29T11:15:11.886983482Z"
+    created: "2026-12-09T15:44:50.58982975Z"
     dependencies:
     - condition: valkey.enabled
       name: valkey
@@ -8499,7 +8499,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.81.4
-    created: "2026-11-29T11:15:11.879348237Z"
+    created: "2026-12-09T15:44:50.584779449Z"
     dependencies:
     - condition: valkey.enabled
       name: valkey
@@ -8542,7 +8542,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.81.4
-    created: "2026-11-29T11:15:11.871916115Z"
+    created: "2026-12-09T15:44:50.578790676Z"
     dependencies:
     - condition: valkey.enabled
       name: valkey
@@ -8583,7 +8583,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.80.5
-    created: "2026-11-29T11:15:11.864499728Z"
+    created: "2026-12-09T15:44:50.572810465Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -8624,7 +8624,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 1.76.1
-    created: "2026-11-29T11:15:11.813086989Z"
+    created: "2026-12-09T15:44:50.532466238Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -8665,7 +8665,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 1.76.1
-    created: "2026-11-29T11:15:11.805173732Z"
+    created: "2026-12-09T15:44:50.526382381Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -8706,7 +8706,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.58.2
-    created: "2026-11-29T11:15:11.780974535Z"
+    created: "2026-12-09T15:44:50.508621451Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -8747,7 +8747,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.55.3
-    created: "2026-11-29T11:15:11.774108596Z"
+    created: "2026-12-09T15:44:50.503503718Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -8788,7 +8788,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.55.3
-    created: "2026-11-29T11:15:11.768359159Z"
+    created: "2026-12-09T15:44:50.498373903Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -8829,7 +8829,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.54.4
-    created: "2026-11-29T11:15:11.76120168Z"
+    created: "2026-12-09T15:44:50.493990881Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -8870,7 +8870,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.49.0
-    created: "2026-11-29T11:15:11.754231008Z"
+    created: "2026-12-09T15:44:50.488472227Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -8911,7 +8911,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.49.0
-    created: "2026-11-29T11:15:11.747323988Z"
+    created: "2026-12-09T15:44:50.482739371Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -8952,7 +8952,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.48.3
-    created: "2026-11-29T11:15:11.741639002Z"
+    created: "2026-12-09T15:44:50.477707503Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -8993,7 +8993,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.47.3
-    created: "2026-11-29T11:15:11.734402154Z"
+    created: "2026-12-09T15:44:50.473541528Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -9034,7 +9034,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.45.1
-    created: "2026-11-29T11:15:11.727565229Z"
+    created: "2026-12-09T15:44:50.468500572Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -9075,7 +9075,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.34.2
-    created: "2026-11-29T11:15:11.720674632Z"
+    created: "2026-12-09T15:44:50.463585982Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -9114,7 +9114,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.33.1
-    created: "2026-11-29T11:15:11.715641609Z"
+    created: "2026-12-09T15:44:50.459734793Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -9158,7 +9158,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.30.2
-    created: "2026-11-29T11:15:11.709166166Z"
+    created: "2026-12-09T15:44:50.454869407Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -9197,7 +9197,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.30.0
-    created: "2026-11-29T11:15:11.702929324Z"
+    created: "2026-12-09T15:44:50.4501331Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -9230,7 +9230,7 @@ entries:
       artifacthub.io/changes: "- Updated to n8n v1.30.0        \n"
     apiVersion: v2
     appVersion: 1.30.0
-    created: "2026-11-29T11:15:11.69741081Z"
+    created: "2026-12-09T15:44:50.445681064Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -9268,7 +9268,7 @@ entries:
               url: https://github.com/8gears/n8n-helm-chart/pull/63
     apiVersion: v2
     appVersion: 1.22.3
-    created: "2026-11-29T11:15:11.690174923Z"
+    created: "2026-12-09T15:44:50.440576006Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -9318,7 +9318,7 @@ entries:
         PR\"\n      url: https://github.com/8gears/n8n-helm-chart/pull/46\n"
     apiVersion: v2
     appVersion: 1.22.3
-    created: "2026-11-29T11:15:11.683826656Z"
+    created: "2026-12-09T15:44:50.435933336Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -9361,7 +9361,7 @@ entries:
         PR\"\n      url: https://github.com/8gears/n8n-helm-chart/pull/46\n"
     apiVersion: v2
     appVersion: 1.7.1
-    created: "2026-11-29T11:15:11.677292657Z"
+    created: "2026-12-09T15:44:50.430089596Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -9410,7 +9410,7 @@ entries:
               url: https://github.com/8gears/n8n-helm-chart/pull/46
     apiVersion: v2
     appVersion: 1.5.1
-    created: "2026-11-29T11:15:11.670969782Z"
+    created: "2026-12-09T15:44:50.426142853Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -9454,7 +9454,7 @@ entries:
               url: https://github.com/8gears/n8n-helm-chart/pull/46
     apiVersion: v2
     appVersion: 1.5.1
-    created: "2026-11-29T11:15:11.664550338Z"
+    created: "2026-12-09T15:44:50.421224122Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -9490,7 +9490,7 @@ entries:
         \         \n"
     apiVersion: v2
     appVersion: 0.236.3
-    created: "2026-11-29T11:15:11.658273803Z"
+    created: "2026-12-09T15:44:50.416463669Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -9532,7 +9532,7 @@ entries:
         aka @swarnat\"\n      url: https://github.com/swarnat\n"
     apiVersion: v2
     appVersion: 0.217.1
-    created: "2026-11-29T11:15:11.652365528Z"
+    created: "2026-12-09T15:44:50.410856993Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -9571,7 +9571,7 @@ entries:
         \   - name: \"Stefan Warnat aka @swarnat\"\n      url: https://github.com/swarnat\n"
     apiVersion: v2
     appVersion: 0.217.1
-    created: "2026-11-29T11:15:11.797626431Z"
+    created: "2026-12-09T15:44:50.52151024Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -9602,7 +9602,7 @@ entries:
     version: 0.9.0
   - apiVersion: v2
     appVersion: 0.210.0
-    created: "2026-11-29T11:15:11.790357319Z"
+    created: "2026-12-09T15:44:50.516024111Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -9633,7 +9633,7 @@ entries:
     version: 0.8.0
   - apiVersion: v2
     appVersion: 0.209.4
-    created: "2026-11-29T11:15:11.784106111Z"
+    created: "2026-12-09T15:44:50.510888917Z"
     description: A Kubernetes Helm chart for n8n a free and open fair-code licensed
       node based Workflow Automation Tool. Easily automate tasks across different
       services.
@@ -9660,7 +9660,7 @@ entries:
     version: 0.7.0
   - apiVersion: v2
     appVersion: 0.111.0
-    created: "2026-11-29T11:15:11.783421235Z"
+    created: "2026-12-09T15:44:50.510333858Z"
     description: A Kubernetes Helm chart for n8n a free and open fair-code licensed
       node based Workflow Automation Tool. Easily automate tasks across different
       services.
@@ -9687,7 +9687,7 @@ entries:
     version: 0.5.0
   - apiVersion: v2
     appVersion: 0.110.3
-    created: "2026-11-29T11:15:11.782692729Z"
+    created: "2026-12-09T15:44:50.509781925Z"
     description: A Kubernetes Helm chart for n8n a free and open fair-code licensed
       node based Workflow Automation Tool. Easily automate tasks across different
       services.
@@ -9714,7 +9714,7 @@ entries:
     version: 0.4.0
   - apiVersion: v2
     appVersion: 0.109.0
-    created: "2026-11-29T11:15:11.781968309Z"
+    created: "2026-12-09T15:44:50.509220026Z"
     description: A Kubernetes Helm chart for n8n a free and open fair-code licensed
       node based Workflow Automation Tool. Easily automate tasks across different
       services.
@@ -9741,7 +9741,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: 0.100.0
-    created: "2026-11-29T11:15:11.678074123Z"
+    created: "2026-12-09T15:44:50.430665426Z"
     description: A Kubernetes Helm chart for n8n a free and open fair-code licensed
       node based Workflow Automation Tool. Easily automate tasks across different
       services.
@@ -9768,7 +9768,7 @@ entries:
     version: 0.2.0
   - apiVersion: v2
     appVersion: 0.94.1
-    created: "2026-11-29T11:15:11.645935891Z"
+    created: "2026-12-09T15:44:50.406532914Z"
     description: A Kubernetes Helm chart for n8n a free and open fair-code licensed
       node based Workflow Automation Tool. Easily automate tasks across different
       services.
@@ -9795,7 +9795,7 @@ entries:
     version: 0.1.2
   - apiVersion: v2
     appVersion: 0.94.1
-    created: "2026-11-29T11:15:11.645257718Z"
+    created: "2026-12-09T15:44:50.405366167Z"
     description: A Kubernetes Helm chart for n8n a free and open fair-code licensed
       node based Workflow Automation Tool. Easily automate tasks across different
       services.
@@ -9822,7 +9822,7 @@ entries:
     version: 0.1.1
   - apiVersion: v2
     appVersion: 0.94.1
-    created: "2026-11-29T11:15:11.644580718Z"
+    created: "2026-12-09T15:44:50.404801043Z"
     description: A Kubernetes Helm chart for n8n a free and open fair-code licensed
       node based Workflow Automation Tool. Easily automate tasks across different
       services.
@@ -9850,7 +9850,26 @@ entries:
   opencloud:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:12.008842402Z"
+    created: "2026-12-09T15:44:50.68787073Z"
+    description: OpenCloud Helm community chart
+    digest: 83352385f28edb562496d759672cc00fe3730715e833b3fbc91afca3d574d292
+    keywords:
+    - opencloud
+    - owncloud
+    - ocis
+    maintainers:
+    - name: Tim Herbert
+      url: https://timherbert.de
+    name: opencloud
+    sources:
+    - https://github.com/Tim-herbie/opencloud-helm
+    type: application
+    urls:
+    - https://notepass.github.io/helm-oci-proxied-charts/charts/opencloud-3.3.0.tgz
+    version: 3.3.0
+  - apiVersion: v2
+    appVersion: latest
+    created: "2026-12-09T15:44:50.685080525Z"
     description: OpenCloud Helm community chart
     digest: 82db11ecf1127e8d42ac58040186364ea2d7a6c32fd572b33f7bc11ac38b5b69
     keywords:
@@ -9869,7 +9888,7 @@ entries:
     version: 3.2.3
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:12.004044496Z"
+    created: "2026-12-09T15:44:50.681597342Z"
     description: OpenCloud Helm community chart
     digest: 794010fb71e5afe1b3779e45e1153b487fb5025eaaeb141e23da3c17b08f6d60
     keywords:
@@ -9888,7 +9907,7 @@ entries:
     version: 3.2.2
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:12.000824354Z"
+    created: "2026-12-09T15:44:50.679011144Z"
     description: OpenCloud Helm community chart
     digest: 961d657d182c1ccb18174f558ef4e03edeb000c1bae0147021f322b17b7a2822
     keywords:
@@ -9907,7 +9926,7 @@ entries:
     version: 3.2.1
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:11.996762337Z"
+    created: "2026-12-09T15:44:50.675369197Z"
     description: OpenCloud Helm community chart
     digest: d1a3849d68ff261be95453c9f04ce9bac4e9024c36a8b69aaafe8449ae8702cb
     keywords:
@@ -9926,7 +9945,7 @@ entries:
     version: 3.2.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:11.993522278Z"
+    created: "2026-12-09T15:44:50.672588836Z"
     description: OpenCloud Helm community chart
     digest: 3e948e9583658a6df1547ba09e14c6e43f9d53600f3d7ba7f7fcac33724f2b52
     keywords:
@@ -9945,7 +9964,7 @@ entries:
     version: 3.1.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:11.990297928Z"
+    created: "2026-12-09T15:44:50.669903188Z"
     description: OpenCloud Helm community chart
     digest: abd16a8542ce29df9a8d706b09c37e49d4da92072eb9cc9632c614e5ef7bb9fc
     keywords:
@@ -9964,7 +9983,7 @@ entries:
     version: 3.0.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:11.985986165Z"
+    created: "2026-12-09T15:44:50.666306755Z"
     description: OpenCloud Helm community chart
     digest: fa744de0953ddb5a1132e6f3d0caababf3cdbe6c2347f300fa4a4f833b118617
     keywords:
@@ -9983,7 +10002,7 @@ entries:
     version: 2.4.7
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:11.983714472Z"
+    created: "2026-12-09T15:44:50.664428867Z"
     description: OpenCloud Helm community chart
     digest: 69cf2b19fdbe1d75b357fa3817ffd0632547ba8a8d1b97d464bec292933cb687
     keywords:
@@ -10002,7 +10021,7 @@ entries:
     version: 2.4.6
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:11.981267111Z"
+    created: "2026-12-09T15:44:50.662474314Z"
     description: OpenCloud Helm community chart
     digest: 0c16741d8cdc9456ea19f799debe3709c067e3ccac60aaa7cd946102eff1b1cc
     keywords:
@@ -10021,7 +10040,7 @@ entries:
     version: 2.4.5
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:11.977577478Z"
+    created: "2026-12-09T15:44:50.659718585Z"
     description: OpenCloud Helm community chart
     digest: 35e277ddd97dfeb069bfb98f13cf1edc65f3b5a5adcc78c1dc3a38eefc195563
     keywords:
@@ -10040,7 +10059,7 @@ entries:
     version: 2.4.4
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:11.975267764Z"
+    created: "2026-12-09T15:44:50.657895621Z"
     description: OpenCloud Helm community chart
     digest: b6701523bce7bea1418109d6df11a720ce4639ba8a2493f40ba6b05de1fb4298
     keywords:
@@ -10059,7 +10078,7 @@ entries:
     version: 2.4.3
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:11.972854827Z"
+    created: "2026-12-09T15:44:50.655979125Z"
     description: OpenCloud Helm community chart
     digest: 35fb99eaa84dde5881ab7c224fd9f1ce74b5adf2790244d73d3d256d31647e8f
     keywords:
@@ -10078,7 +10097,7 @@ entries:
     version: 2.4.2
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:11.968946957Z"
+    created: "2026-12-09T15:44:50.652855345Z"
     description: OpenCloud Helm community chart
     digest: e5cd1e130bb60712db5c910498017767724490f35e1b21bebed2fcceb63b6ee3
     keywords:
@@ -10097,7 +10116,7 @@ entries:
     version: 2.4.1
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:11.966627526Z"
+    created: "2026-12-09T15:44:50.65103865Z"
     description: OpenCloud Helm community chart
     digest: a36945d438393d8c1b4567bbb0a74d9331905f54616996f7550408208d79c9b2
     keywords:
@@ -10116,7 +10135,7 @@ entries:
     version: 2.4.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:11.964286142Z"
+    created: "2026-12-09T15:44:50.649180984Z"
     description: OpenCloud Helm community chart
     digest: 2bf440d6083e785d628b47dca8921ce39c64dd7c66ca256f7612b996ea5be63d
     keywords:
@@ -10135,7 +10154,7 @@ entries:
     version: 2.3.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:11.960829437Z"
+    created: "2026-12-09T15:44:50.646341173Z"
     description: OpenCloud Helm community chart
     digest: c1b9958a02e3487b5d0eef5f901f3121c87c9ec460f07b6f8366f9357b97c3d7
     keywords:
@@ -10154,7 +10173,7 @@ entries:
     version: 2.2.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:11.958724638Z"
+    created: "2026-12-09T15:44:50.644527142Z"
     description: OpenCloud Helm community chart
     digest: 3c1e7074ce9885d8cdecab6439210bba4a601048cc86717423f15d11638b0c20
     keywords:
@@ -10173,7 +10192,7 @@ entries:
     version: 2.1.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:11.956585875Z"
+    created: "2026-12-09T15:44:50.642711739Z"
     description: OpenCloud Helm community chart
     digest: 7e8d502605619c5ba8afd1126a2f0698dc93f88e9309c493e07dd2964f0a7be4
     keywords:
@@ -10192,7 +10211,7 @@ entries:
     version: 2.0.1
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:11.953554779Z"
+    created: "2026-12-09T15:44:50.640059192Z"
     description: OpenCloud Helm community chart
     digest: df21f79785fa3b15e7220b9c54d54500cd930c90e47557419b18862ad9331063
     keywords:
@@ -10211,7 +10230,7 @@ entries:
     version: 2.0.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:11.951553825Z"
+    created: "2026-12-09T15:44:50.638400325Z"
     description: OpenCloud Helm community chart
     digest: 3c263fec3af7f68d04263ee111a1f53e446c723268f8c3d99bfed2396722183d
     keywords:
@@ -10230,7 +10249,7 @@ entries:
     version: 1.0.1
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:11.949599578Z"
+    created: "2026-12-09T15:44:50.63683451Z"
     description: OpenCloud Helm community chart
     digest: e08c97a40c908224f6d5a014c5115c25c12cc6926d303f306fda45c613e44254
     keywords:
@@ -10249,7 +10268,7 @@ entries:
     version: 1.0.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:11.947528643Z"
+    created: "2026-12-09T15:44:50.635233611Z"
     description: OpenCloud Helm community chart
     digest: 81a3edcc4f3104d57ba42bfb5e239c056f2975784aa804c89d466ddbfe675713
     keywords:
@@ -10268,7 +10287,7 @@ entries:
     version: 0.4.1
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:11.943756682Z"
+    created: "2026-12-09T15:44:50.632305231Z"
     description: OpenCloud Helm community chart
     digest: 72506e31cf341a1d0a0fc02de0359e1e22c72465ea3d6fb63811fa83501377b7
     keywords:
@@ -10287,7 +10306,7 @@ entries:
     version: 0.4.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:11.941459452Z"
+    created: "2026-12-09T15:44:50.630492993Z"
     description: OpenCloud Helm community chart
     digest: 567976b9ba8a4c401a2565adbf1923487d8d67698b3068ddc7f2aae4fc6a9225
     keywords:
@@ -10306,7 +10325,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-29T11:15:11.939072393Z"
+    created: "2026-12-09T15:44:50.628652122Z"
     description: OpenCloud Helm community chart
     digest: dd47cdce576cb67048d4c34d3a0c43ab7c9051bab8419f9526a98015e1602e14
     keywords:
@@ -10326,7 +10345,7 @@ entries:
   paperless-ngx:
   - apiVersion: v2
     appVersion: 3.5.1
-    created: "2026-11-29T11:15:12.694597399Z"
+    created: "2026-12-09T15:44:51.206591361Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -10361,7 +10380,7 @@ entries:
     version: 0.3.30
   - apiVersion: v2
     appVersion: 3.5.1
-    created: "2026-11-29T11:15:12.676746994Z"
+    created: "2026-12-09T15:44:51.192488207Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -10396,7 +10415,7 @@ entries:
     version: 0.3.29
   - apiVersion: v2
     appVersion: 3.5.1
-    created: "2026-11-29T11:15:12.667223277Z"
+    created: "2026-12-09T15:44:51.184288543Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -10431,7 +10450,7 @@ entries:
     version: 0.3.28
   - apiVersion: v2
     appVersion: 3.4.2
-    created: "2026-11-29T11:15:12.65688103Z"
+    created: "2026-12-09T15:44:51.176757249Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -10466,7 +10485,7 @@ entries:
     version: 0.3.27
   - apiVersion: v2
     appVersion: 3.4.1
-    created: "2026-11-29T11:15:12.649391248Z"
+    created: "2026-12-09T15:44:51.170433439Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -10501,7 +10520,7 @@ entries:
     version: 0.3.26
   - apiVersion: v2
     appVersion: 3.3.3
-    created: "2026-11-29T11:15:12.640360855Z"
+    created: "2026-12-09T15:44:51.163891485Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -10536,7 +10555,7 @@ entries:
     version: 0.3.25
   - apiVersion: v2
     appVersion: 3.3.0
-    created: "2026-11-29T11:15:12.63139269Z"
+    created: "2026-12-09T15:44:51.157807468Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -10571,7 +10590,7 @@ entries:
     version: 0.3.24
   - apiVersion: v2
     appVersion: 3.2.1
-    created: "2026-11-29T11:15:12.622508051Z"
+    created: "2026-12-09T15:44:51.151787917Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -10606,7 +10625,7 @@ entries:
     version: 0.3.23
   - apiVersion: v2
     appVersion: 3.1.3
-    created: "2026-11-29T11:15:12.61412922Z"
+    created: "2026-12-09T15:44:51.145655762Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -10641,7 +10660,7 @@ entries:
     version: 0.3.22
   - apiVersion: v2
     appVersion: 3.1.0
-    created: "2026-11-29T11:15:12.606109421Z"
+    created: "2026-12-09T15:44:51.139290795Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -10676,7 +10695,7 @@ entries:
     version: 0.3.21
   - apiVersion: v2
     appVersion: 3.0.5
-    created: "2026-11-29T11:15:12.598016887Z"
+    created: "2026-12-09T15:44:51.132967251Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -10711,7 +10730,7 @@ entries:
     version: 0.3.20
   - apiVersion: v2
     appVersion: 2.20.15
-    created: "2026-11-29T11:15:12.583069252Z"
+    created: "2026-12-09T15:44:51.121245741Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -10746,7 +10765,7 @@ entries:
     version: 0.3.19
   - apiVersion: v2
     appVersion: 2.20.14
-    created: "2026-11-29T11:15:12.575021242Z"
+    created: "2026-12-09T15:44:51.115443815Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -10781,7 +10800,7 @@ entries:
     version: 0.3.18
   - apiVersion: v2
     appVersion: 2.20.13
-    created: "2026-11-29T11:15:12.565856838Z"
+    created: "2026-12-09T15:44:51.109387865Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -10816,7 +10835,7 @@ entries:
     version: 0.3.17
   - apiVersion: v2
     appVersion: 2.20.11
-    created: "2026-11-29T11:15:12.557931598Z"
+    created: "2026-12-09T15:44:51.102769024Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -10851,7 +10870,7 @@ entries:
     version: 0.3.16
   - apiVersion: v2
     appVersion: 2.20.10
-    created: "2026-11-29T11:15:12.549565581Z"
+    created: "2026-12-09T15:44:51.094759703Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -10886,7 +10905,7 @@ entries:
     version: 0.3.15
   - apiVersion: v2
     appVersion: 2.20.9
-    created: "2026-11-29T11:15:12.541173366Z"
+    created: "2026-12-09T15:44:51.089504983Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -10921,7 +10940,7 @@ entries:
     version: 0.3.14
   - apiVersion: v2
     appVersion: 2.20.8
-    created: "2026-11-29T11:15:12.533614554Z"
+    created: "2026-12-09T15:44:51.08334706Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -10956,7 +10975,7 @@ entries:
     version: 0.3.13
   - apiVersion: v2
     appVersion: 2.20.7
-    created: "2026-11-29T11:15:12.524844002Z"
+    created: "2026-12-09T15:44:51.077125409Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -10991,7 +11010,7 @@ entries:
     version: 0.3.12
   - apiVersion: v2
     appVersion: 2.20.6
-    created: "2026-11-29T11:15:12.51650942Z"
+    created: "2026-12-09T15:44:51.070915286Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11026,7 +11045,7 @@ entries:
     version: 0.3.11
   - apiVersion: v2
     appVersion: 2.20.4
-    created: "2026-11-29T11:15:12.50774175Z"
+    created: "2026-12-09T15:44:51.064747453Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11061,7 +11080,7 @@ entries:
     version: 0.3.10
   - apiVersion: v2
     appVersion: 2.20.4
-    created: "2026-11-29T11:15:12.743122052Z"
+    created: "2026-12-09T15:44:51.241262225Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11096,7 +11115,7 @@ entries:
     version: 0.3.9
   - apiVersion: v2
     appVersion: 2.20.3
-    created: "2026-11-29T11:15:12.734783975Z"
+    created: "2026-12-09T15:44:51.235084741Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11131,7 +11150,7 @@ entries:
     version: 0.3.8
   - apiVersion: v2
     appVersion: 2.20.1
-    created: "2026-11-29T11:15:12.72660567Z"
+    created: "2026-12-09T15:44:51.229342726Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11166,7 +11185,7 @@ entries:
     version: 0.3.7
   - apiVersion: v2
     appVersion: 2.20.1
-    created: "2026-11-29T11:15:12.718265776Z"
+    created: "2026-12-09T15:44:51.223301067Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11201,7 +11220,7 @@ entries:
     version: 0.3.6
   - apiVersion: v2
     appVersion: 2.20.0
-    created: "2026-11-29T11:15:12.711206658Z"
+    created: "2026-12-09T15:44:51.218122042Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11236,7 +11255,7 @@ entries:
     version: 0.3.5
   - apiVersion: v2
     appVersion: 2.19.6
-    created: "2026-11-29T11:15:12.702773786Z"
+    created: "2026-12-09T15:44:51.212583655Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11271,7 +11290,7 @@ entries:
     version: 0.3.4
   - apiVersion: v2
     appVersion: 2.19.6
-    created: "2026-11-29T11:15:12.684333548Z"
+    created: "2026-12-09T15:44:51.198558769Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11306,7 +11325,7 @@ entries:
     version: 0.3.3
   - apiVersion: v2
     appVersion: 2.19.4
-    created: "2026-11-29T11:15:12.589333325Z"
+    created: "2026-12-09T15:44:51.126532965Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11341,7 +11360,7 @@ entries:
     version: 0.3.2
   - apiVersion: v2
     appVersion: 2.19.2
-    created: "2026-11-29T11:15:12.499813385Z"
+    created: "2026-12-09T15:44:51.058564195Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11376,7 +11395,7 @@ entries:
     version: 0.3.1
   - apiVersion: v2
     appVersion: 2.19.2
-    created: "2026-11-29T11:15:12.493243849Z"
+    created: "2026-12-09T15:44:51.053681448Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11411,7 +11430,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: 2.18.4
-    created: "2026-11-29T11:15:12.378714926Z"
+    created: "2026-12-09T15:44:50.96847582Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11446,7 +11465,7 @@ entries:
     version: 0.2.10
   - apiVersion: v2
     appVersion: 2.18.4
-    created: "2026-11-29T11:15:12.484948455Z"
+    created: "2026-12-09T15:44:51.047272094Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11481,7 +11500,7 @@ entries:
     version: 0.2.9
   - apiVersion: v2
     appVersion: 2.18.4
-    created: "2026-11-29T11:15:12.47196122Z"
+    created: "2026-12-09T15:44:51.036725999Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11516,7 +11535,7 @@ entries:
     version: 0.2.8
   - apiVersion: v2
     appVersion: 2.18.2
-    created: "2026-11-29T11:15:12.457200333Z"
+    created: "2026-12-09T15:44:51.027689536Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11551,7 +11570,7 @@ entries:
     version: 0.2.7
   - apiVersion: v2
     appVersion: 2.18.1
-    created: "2026-11-29T11:15:12.444985665Z"
+    created: "2026-12-09T15:44:51.018448143Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11586,7 +11605,7 @@ entries:
     version: 0.2.6
   - apiVersion: v2
     appVersion: 2.17.1
-    created: "2026-11-29T11:15:12.431916728Z"
+    created: "2026-12-09T15:44:51.00827988Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11621,7 +11640,7 @@ entries:
     version: 0.2.5
   - apiVersion: v2
     appVersion: 2.17.1
-    created: "2026-11-29T11:15:12.417867609Z"
+    created: "2026-12-09T15:44:50.998011786Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11656,7 +11675,7 @@ entries:
     version: 0.2.4
   - apiVersion: v2
     appVersion: 2.17.1
-    created: "2026-11-29T11:15:12.404712784Z"
+    created: "2026-12-09T15:44:50.988852567Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11691,7 +11710,7 @@ entries:
     version: 0.2.3
   - apiVersion: v2
     appVersion: 2.17.1
-    created: "2026-11-29T11:15:12.392409413Z"
+    created: "2026-12-09T15:44:50.978971483Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11726,7 +11745,7 @@ entries:
     version: 0.2.2
   - apiVersion: v2
     appVersion: 2.17.1
-    created: "2026-11-29T11:15:12.364707194Z"
+    created: "2026-12-09T15:44:50.958153849Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11761,7 +11780,7 @@ entries:
     version: 0.2.1
   - apiVersion: v2
     appVersion: 2.17.1
-    created: "2026-11-29T11:15:12.350377498Z"
+    created: "2026-12-09T15:44:50.947239484Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11796,7 +11815,7 @@ entries:
     version: 0.2.0
   - apiVersion: v2
     appVersion: 2.17.1
-    created: "2026-11-29T11:15:12.244721292Z"
+    created: "2026-12-09T15:44:50.869632406Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11831,7 +11850,7 @@ entries:
     version: 0.1.24
   - apiVersion: v2
     appVersion: 2.17.1
-    created: "2026-11-29T11:15:12.230000412Z"
+    created: "2026-12-09T15:44:50.859847822Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11866,7 +11885,7 @@ entries:
     version: 0.1.23
   - apiVersion: v2
     appVersion: 2.17.1
-    created: "2026-11-29T11:15:12.217421585Z"
+    created: "2026-12-09T15:44:50.849876852Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11901,7 +11920,7 @@ entries:
     version: 0.1.22
   - apiVersion: v2
     appVersion: 2.15.3
-    created: "2026-11-29T11:15:12.20451006Z"
+    created: "2026-12-09T15:44:50.83997053Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11936,7 +11955,7 @@ entries:
     version: 0.1.21
   - apiVersion: v2
     appVersion: 2.15.3
-    created: "2026-11-29T11:15:12.191360197Z"
+    created: "2026-12-09T15:44:50.829148569Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -11971,7 +11990,7 @@ entries:
     version: 0.1.20
   - apiVersion: v2
     appVersion: 2.15.3
-    created: "2026-11-29T11:15:12.164390363Z"
+    created: "2026-12-09T15:44:50.80920835Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -12006,7 +12025,7 @@ entries:
     version: 0.1.19
   - apiVersion: v2
     appVersion: 2.15.3
-    created: "2026-11-29T11:15:12.150436014Z"
+    created: "2026-12-09T15:44:50.798206143Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -12041,7 +12060,7 @@ entries:
     version: 0.1.18
   - apiVersion: v2
     appVersion: 2.15.3
-    created: "2026-11-29T11:15:12.137117887Z"
+    created: "2026-12-09T15:44:50.789114486Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -12076,7 +12095,7 @@ entries:
     version: 0.1.17
   - apiVersion: v2
     appVersion: 2.15.3
-    created: "2026-11-29T11:15:12.124291919Z"
+    created: "2026-12-09T15:44:50.779786522Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -12111,7 +12130,7 @@ entries:
     version: 0.1.16
   - apiVersion: v2
     appVersion: 2.15.3
-    created: "2026-11-29T11:15:12.111525139Z"
+    created: "2026-12-09T15:44:50.769534086Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -12146,7 +12165,7 @@ entries:
     version: 0.1.15
   - apiVersion: v2
     appVersion: 2.15.3
-    created: "2026-11-29T11:15:12.097802198Z"
+    created: "2026-12-09T15:44:50.759391953Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -12181,7 +12200,7 @@ entries:
     version: 0.1.14
   - apiVersion: v2
     appVersion: 2.15.3
-    created: "2026-11-29T11:15:12.085165402Z"
+    created: "2026-12-09T15:44:50.749569382Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -12216,7 +12235,7 @@ entries:
     version: 0.1.13
   - apiVersion: v2
     appVersion: 2.15.3
-    created: "2026-11-29T11:15:12.072812525Z"
+    created: "2026-12-09T15:44:50.739187886Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -12251,7 +12270,7 @@ entries:
     version: 0.1.12
   - apiVersion: v2
     appVersion: 2.15.3
-    created: "2026-11-29T11:15:12.058843442Z"
+    created: "2026-12-09T15:44:50.728546944Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -12286,7 +12305,7 @@ entries:
     version: 0.1.11
   - apiVersion: v2
     appVersion: 2.15.1
-    created: "2026-11-29T11:15:12.046590024Z"
+    created: "2026-12-09T15:44:50.718734383Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -12321,7 +12340,7 @@ entries:
     version: 0.1.10
   - apiVersion: v2
     appVersion: 2.15.1
-    created: "2026-11-29T11:15:12.336279337Z"
+    created: "2026-12-09T15:44:50.937922897Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -12356,7 +12375,7 @@ entries:
     version: 0.1.9
   - apiVersion: v2
     appVersion: 2.15.1
-    created: "2026-11-29T11:15:12.322270516Z"
+    created: "2026-12-09T15:44:50.928590206Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -12391,7 +12410,7 @@ entries:
     version: 0.1.8
   - apiVersion: v2
     appVersion: 2.15.0
-    created: "2026-11-29T11:15:12.310008066Z"
+    created: "2026-12-09T15:44:50.919382914Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -12426,7 +12445,7 @@ entries:
     version: 0.1.7
   - apiVersion: v2
     appVersion: 2.14.7
-    created: "2026-11-29T11:15:12.297343447Z"
+    created: "2026-12-09T15:44:50.909597189Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -12461,7 +12480,7 @@ entries:
     version: 0.1.6
   - apiVersion: v2
     appVersion: 2.14.7
-    created: "2026-11-29T11:15:12.283276894Z"
+    created: "2026-12-09T15:44:50.899538542Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -12496,7 +12515,7 @@ entries:
     version: 0.1.5
   - apiVersion: v2
     appVersion: 2.14.7
-    created: "2026-11-29T11:15:12.270685838Z"
+    created: "2026-12-09T15:44:50.890335586Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -12531,7 +12550,7 @@ entries:
     version: 0.1.4
   - apiVersion: v2
     appVersion: 2.14.7
-    created: "2026-11-29T11:15:12.257732456Z"
+    created: "2026-12-09T15:44:50.880384952Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -12566,7 +12585,7 @@ entries:
     version: 0.1.3
   - apiVersion: v2
     appVersion: 2.14.7
-    created: "2026-11-29T11:15:12.176827508Z"
+    created: "2026-12-09T15:44:50.819583156Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -12601,7 +12620,7 @@ entries:
     version: 0.1.2
   - apiVersion: v2
     appVersion: 2.14.7
-    created: "2026-11-29T11:15:12.032835557Z"
+    created: "2026-12-09T15:44:50.708824469Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -12636,7 +12655,7 @@ entries:
     version: 0.1.1
   - apiVersion: v2
     appVersion: 2.14.7
-    created: "2026-11-29T11:15:12.020750152Z"
+    created: "2026-12-09T15:44:50.697978047Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -12669,4 +12688,4 @@ entries:
     urls:
     - https://notepass.github.io/helm-oci-proxied-charts/charts/paperless-ngx-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-29T11:15:08.699298233Z"
+generated: "2026-12-09T15:44:48.119436057Z"
